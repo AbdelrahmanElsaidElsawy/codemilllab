@@ -4,8 +4,11 @@ Static site for CodeCraftLab classes. No build step and no framework: GitHub Pag
 files in this repository exactly as they are, so any page can be edited in a plain text editor
 and pushed.
 
-Live URL: set once Pages is enabled for this repository
-(Settings &rarr; Pages &rarr; Source: Deploy from a branch, `main` / `/ (root)`).
+Live URL: <https://abdelrahmanelsaidelsawy.github.io/codemilllab/>
+Repository: <https://github.com/AbdelrahmanElsaidElsawy/codemilllab> (public)
+
+Pages source is `main` / root, so a push republishes the site in about a minute. Renaming the
+repository changes that URL, so do it before the link is printed anywhere: `gh repo rename <name>`.
 
 ## Layout
 
