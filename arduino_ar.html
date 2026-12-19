@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="دورة الأردوينو والإلكترونيات للمبتدئين: ثلاث محاضرات و70 شريحة تغطي أساسيات الكهرباء وقانون أوم والقياس ولوحة الأردوينو Uno وأساسيات الروبوتيك، مع ثلاثة كتب تمارين.">
+<title>الأردوينو والإلكترونيات للمبتدئين — كود كرافت لاب</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar__inner">
+    <a class="brand" href="index_ar.html">كود<span>كرافت</span>لاب</a>
+    <nav class="site-nav" aria-label="القوائم">
+      <a href="index_ar.html">الرئيسية</a>
+      <a class="active" href="arduino_ar.html">الدورات</a>
+      <a href="weekly_ar.html">التحديث الأسبوعي</a>
+    </nav>
+    <div class="lang-switch" aria-label="اللغة">
+      <a href="arduino.html" title="English">EN</a>
+      <a class="active" href="arduino_ar.html" title="العربية">AR</a>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero__inner">
+    <p class="kicker">دورة &middot; للمبتدئين</p>
+    <h1>الأردوينو والإلكترونيات للمبتدئين</h1>
+    <p class="lead">ثلاث محاضرات و70 شريحة وتسع تجارب توصيل و15 سؤال تدريب. نبدأ من «ما هي
+    الكهرباء؟» وننتهي بروبوت يتجنّب العوائق، فيه حسّاس حرارة وشاشة عرض، برمجتَه ووصّلت أسلاكه بنفسك.
+    كتب التمارين بالعربية، وأسماء القطع بالإنجليزية لأنها المطبوعة على القطع نفسها.</p>
+    <ul class="chips">
+      <li>من 11 إلى 18 سنة</li>
+      <li>3 محاضرات &middot; 70 شريحة</li>
+      <li>3 كتب تمارين &middot; 15 سؤالًا</li>
+      <li>تفتح بدون إنترنت</li>
+    </ul>
+  </div>
+</section>
+
+<main class="wrap">
+
+  <h2>افتح المادة</h2>
+  <div class="cards">
+    <article class="card">
+      <p class="meta">70 شريحة &middot; ملف واحد</p>
+      <h3>الشرائح كاملة</h3>
+      <p>المحاضرات الثلاث في ملف واحد. افتحه على كروم أو إيدج أو فايرفوكس، بدون تثبيت برامج وبدون
+      إنترنت.</p>
+      <a class="btn" href="materials/slides.html" target="_blank" rel="noopener">افتح الشرائح</a>
+    </article>
+    <article class="card">
+      <p class="meta">5 أسئلة &middot; التصحيح فوري</p>
+      <h3>كتاب التمارين 1 — الكهرباء</h3>
+      <p>الجهد والتيار والمقاومة، ولماذا يحتاج الليد إلى مقاومة، وماذا يحدث للتيار عندما تتغيّر
+      المقاومة.</p>
+      <a class="btn btn--ghost" href="materials/assignment-1.html" target="_blank" rel="noopener">افتح الكتاب 1</a>
+    </article>
+    <article class="card">
+      <p class="meta">5 أسئلة &middot; تسمية ومطابقة</p>
+      <h3>كتاب التمارين 2A — لوحة Uno</h3>
+      <p>سمِّ أطراف لوحة الأردوينو Uno وصل كل طرف بوظيفته: أطراف التغذية، الأرضي، RESET، الأطراف
+      الرقمية والتماثلية.</p>
+      <a class="btn btn--ghost" href="materials/assignment-2a.html" target="_blank" rel="noopener">افتح الكتاب 2A</a>
+    </article>
+    <article class="card">
+      <p class="meta">5 أسئلة &middot; رموز وتوصيل</p>
+      <h3>كتاب التمارين 2B — الرموز والبرد بورد</h3>
+      <p>رموز المقاومة والمكثّف والليد، وأقطاب البطارية، وأي الفتحات في البرد بورد متصلة فعلًا مع
+      بعضها.</p>
+      <a class="btn btn--ghost" href="materials/assignment-2b.html" target="_blank" rel="noopener">افتح الكتاب 2B</a>
+    </article>
+  </div>
+
+  <h2>محتوى المحاضرات</h2>
+
+  <details open>
+    <summary>المحاضرة الأولى — أساسيات الكهرباء <span class="pill">15 شريحة</span></summary>
+    <ul class="tight">
+      <li>ما هي الكهرباء، ولماذا يجب أن تكون الدائرة مغلقة</li>
+      <li>الجهد (<code>V</code>) والتيار (<code>I</code>) والمقاومة (<code>R</code>) والمكثّفات</li>
+      <li>الليد: القطبية، ولماذا نضع مقاومة على التوالي معه</li>
+      <li>كيف يوصل البرد بورد من الداخل: الصفوف ومسارا التغذية</li>
+      <li>السلامة في المختبر: القصر في الدائرة، صحة القطبية، واختيار النطاق في الأفوميتر</li>
+    </ul>
+    <p class="meta">تطبيقي: تشغيل وميض ليد، ثم التحكم بليد باستخدام زر ضاغط.</p>
+  </details>
+
+  <details>
+    <summary>المحاضرة الثانية — الحسابات والقياس <span class="pill">17 شريحة</span></summary>
+    <ul class="tight">
+      <li>قانون أوم ومثلث <code>V</code> / <code>I</code> / <code>R</code> مع مسائل محلولة خطوة بخطوة</li>
+      <li>التوصيل على التوالي والتوازي: ما الذي يبقى ثابتًا وما الذي يتقسّم</li>
+      <li>قراءة مفتاح النطاق في الأفوميتر، وقياس الجهد والتيار والمقاومة بأمان</li>
+    </ul>
+    <p class="meta">العمليات: حساب تيار الليد ثم قياسه فعليًا؛ بناء مقسّم جهد ومقارنة القيمة
+    المحسوبة بالمقاسة؛ ليدان على التوالي مقابل ليدان على التوازي.</p>
+  </details>
+
+  <details>
+    <summary>المحاضرة الثالثة — لوحة الأردوينو Uno وأساسيات الروبوتيك <span class="pill">36 شريحة</span></summary>
+    <ul class="tight">
+      <li>خريطة اللوحة: التغذية من USB ومن مدخل DC، و <code>5V</code> و <code>3.3V</code> و
+      <code>GND</code> و <code>VIN</code>، والأرضي المشترك، و <code>RESET</code>، وقواعد السلامة المرتبطة بها</li>
+      <li>الأطراف الرقمية <code>D0</code>&ndash;<code>D13</code>؛ المداخل التماثلية
+      <code>A0</code>&ndash;<code>A5</code> ومحول القيمة 10 بت؛ خرج PWM على الأطراف التي عليها علامة <code>~</code> للمحركات والسرفو</li>
+      <li>اتجاه الطرف (<code>IN</code> أو <code>OUT</code>) وكيف يبدو الإشارة على راسم الأشعة</li>
+      <li>الاتصال: Serial/UART على <code>TX</code> و <code>RX</code>، و I2C على <code>SDA</code> و
+      <code>SCL</code> لربط الحساسات وشاشة العرض</li>
+    </ul>
+    <p class="meta">العمليات: توصيل أسلاك روبوت يتجنّب العوائق، وأربعة برامج: حسّاس الحرارة
+    <code>LM35</code>، وزر بضبط <code>INPUT_PULLUP</code>، والتحكم بسرعة المحرك بالمقاومة المتغيرة،
+    وشاشة I2C تعرض درجة الحرارة.</p>
+  </details>
+
+  <h2>كيف تبدو التمارين</h2>
+  <p>كتب التمارين صحّح نفسها فور اختيار الإجابة، وفي نهاية كل كتاب تظهر الدرجة. هذه لقطات من الصفحات
+  نفسها.</p>
+  <div class="cards">
+    <figure class="card" style="margin:0">
+      <p class="meta">الكتاب 1 — الكهرباء</p>
+      <img src="materials/previews/assignment-1.png" width="800" height="500" loading="lazy"
+           alt="لقطة من كتاب التمارين الأول: سؤال عن الجهد في دائرة بسيطة"
+           style="width:100%;height:auto;border:1px solid var(--border);border-radius:.4rem">
+    </figure>
+    <figure class="card" style="margin:0">
+      <p class="meta">الكتاب 2A — تسمية لوحة Uno</p>
+      <img src="materials/previews/assignment-2a.png" width="800" height="500" loading="lazy"
+           alt="لقطة من كتاب التمارين 2A: رسم لوحة الأردوينو المطلوب تسميتها"
+           style="width:100%;height:auto;border:1px solid var(--border);border-radius:.4rem">
+    </figure>
+    <figure class="card" style="margin:0">
+      <p class="meta">الكتاب 2B — الرموز والبرد بورد</p>
+      <img src="materials/previews/assignment-2b.png" width="800" height="500" loading="lazy"
+           alt="لقطة من كتاب التمارين 2B: رموز الدوائر المطلوب التعرّف عليها"
+           style="width:100%;height:auto;border:1px solid var(--border);border-radius:.4rem">
+    </figure>
+  </div>
+
+  <h2>طريقة المذاكرة</h2>
+  <ol class="tight">
+    <li>اقرأ محاضرة واحدة، وتوقّف عند كل مثال.</li>
+    <li>ركّب المثال على البرد بورد قبل النظر في التوصيل المعطى.</li>
+    <li>حلّ كتاب التمارين المقابل بينما المحاضرة ما تزال في ذهنك، ثم أعد الحل حتى تصبح الدرجة 5 من 5.</li>
+    <li>دوِّن في كراية القيم المقاسة بجانب القيم المحسوبة. هذه العادة هي التي تثبّت المحاضرة الثانية.</li>
+  </ol>
+
+  <p class="meta">إذا لم تعرف إلى أي محاضرة ينتمي السؤال، اسأل في الحصة أو راسلنا على
+  <a href="mailto:abdelrahman.elsaid.elsawy@gmail.com">abdelrahman.elsaid.elsawy@gmail.com</a>.</p>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    كود كرافت لاب &middot; <a href="index_ar.html">الرئيسية</a> &middot;
+    <a href="weekly_ar.html">التحديثات الأسبوعية</a> &middot;
+    <a href="https://abdelrahmanelsaidelsawy.github.io/">عن المدرّب</a>
+  </div>
+</footer>
+
+</body>
+</html>

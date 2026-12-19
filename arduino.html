@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Arduino and Electronics for Beginners: three lectures and 70 slides covering electricity basics, Ohm's law and measurement, the Arduino Uno and robotics foundations, with three practice workbooks.">
+<title>Arduino &amp; Electronics for Beginners — CodeCraftLab</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar__inner">
+    <a class="brand" href="index.html">Code<span>Craft</span>Lab</a>
+    <nav class="site-nav" aria-label="Site">
+      <a href="index.html">Home</a>
+      <a class="active" href="arduino.html">Courses</a>
+      <a href="weekly.html">Weekly updates</a>
+    </nav>
+    <div class="lang-switch" aria-label="Language">
+      <a class="active" href="arduino.html" title="English">EN</a>
+      <a href="arduino_ar.html" title="العربية">AR</a>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero__inner">
+    <p class="kicker">Course &middot; beginners</p>
+    <h1>Arduino &amp; Electronics for Beginners</h1>
+    <p class="lead">Three lectures, 70 slides, nine wiring exercises and 15 practice questions.
+    From "what is electricity" to an obstacle-avoidance robot with a temperature sensor and an LCD
+    display. The worksheets are in Arabic; the component names stay in English because that is what
+    is printed on the parts.</p>
+    <ul class="chips">
+      <li>Ages 11&ndash;18</li>
+      <li>3 lectures &middot; 70 slides</li>
+      <li>3 workbooks &middot; 15 questions</li>
+      <li>Opens offline in a browser</li>
+    </ul>
+  </div>
+</section>
+
+<main class="wrap">
+
+  <h2>Open the material</h2>
+  <div class="cards">
+    <article class="card">
+      <p class="meta">70 slides &middot; single file</p>
+      <h3>The full slide deck</h3>
+      <p>All three lectures in one page. Open it in Chrome, Edge or Firefox; no install and no
+      internet connection needed.</p>
+      <a class="btn" href="materials/slides.html" target="_blank" rel="noopener">Open slides</a>
+    </article>
+    <article class="card">
+      <p class="meta">5 questions &middot; corrected on the page</p>
+      <h3>Workbook 1 — Electricity</h3>
+      <p>Voltage, current, resistance, why an LED needs a resistor, and what happens to current
+      when resistance changes.</p>
+      <a class="btn btn--ghost" href="materials/assignment-1.html" target="_blank" rel="noopener">Open workbook 1</a>
+    </article>
+    <article class="card">
+      <p class="meta">5 questions &middot; label and match</p>
+      <h3>Workbook 2A — The Uno board</h3>
+      <p>Label the Arduino Uno and match each part to what it does: power pins, ground, RESET,
+      digital and analog pins.</p>
+      <a class="btn btn--ghost" href="materials/assignment-2a.html" target="_blank" rel="noopener">Open workbook 2A</a>
+    </article>
+    <article class="card">
+      <p class="meta">5 questions &middot; symbols and wiring</p>
+      <h3>Workbook 2B — Symbols &amp; breadboard</h3>
+      <p>Circuit symbols for resistor, capacitor and LED, battery terminals, and which breadboard
+      holes are really connected.</p>
+      <a class="btn btn--ghost" href="materials/assignment-2b.html" target="_blank" rel="noopener">Open workbook 2B</a>
+    </article>
+  </div>
+
+  <h2>Syllabus</h2>
+
+  <details open>
+    <summary>Lecture 1 — Electricity basics <span class="pill">15 slides</span></summary>
+    <ul class="tight">
+      <li>What electricity is, and why a circuit must be closed</li>
+      <li>Voltage (<code>V</code>), current (<code>I</code>), resistance (<code>R</code>), and capacitors</li>
+      <li>LEDs: polarity, and why an LED needs a resistor in series</li>
+      <li>How a breadboard is wired inside (the rows, and the two power rails)</li>
+      <li>Bench safety: short circuits, correct polarity, and the multimeter range switch</li>
+    </ul>
+    <p class="meta">Hands-on: blink an LED, then control an LED with a push button.</p>
+  </details>
+
+  <details>
+    <summary>Lecture 2 — Calculations and measurement <span class="pill">17 slides</span></summary>
+    <ul class="tight">
+      <li>Ohm's law and the <code>V</code> / <code>I</code> / <code>R</code> triangle, with worked step-by-step problems</li>
+      <li>Series and parallel circuits: what stays the same, and what splits</li>
+      <li>Reading the multimeter dial; measuring voltage, current and resistance safely</li>
+    </ul>
+    <p class="meta">Labs: calculate then measure the current of an LED; build a voltage divider and
+    compare the calculated value with the measured one; two LEDs in series against two in parallel.</p>
+  </details>
+
+  <details>
+    <summary>Lecture 3 — The Arduino Uno and robotics foundations <span class="pill">36 slides</span></summary>
+    <ul class="tight">
+      <li>Board map: USB and DC-jack power, <code>5V</code>, <code>3.3V</code>, <code>GND</code>,
+      <code>VIN</code>, common ground, <code>RESET</code>, and the safety rules that go with them</li>
+      <li>Digital pins <code>D0</code>&ndash;<code>D13</code>; analog inputs <code>A0</code>&ndash;<code>A5</code>
+      and the 10-bit ADC; PWM on the <code>~</code> pins for motors and servos</li>
+      <li>Pin direction (<code>IN</code> and <code>OUT</code>), and what a signal looks like on a scope</li>
+      <li>Communication: Serial/UART on <code>TX</code>/<code>RX</code>, and I2C on <code>SDA</code>/<code>SCL</code>
+      for sensors and displays</li>
+    </ul>
+    <p class="meta">Labs: wiring an obstacle-avoidance robot, plus four programs — <code>LM35</code>
+    temperature sensor, a button on <code>INPUT_PULLUP</code>, motor speed from a potentiometer, and an
+    I2C LCD showing the temperature.</p>
+  </details>
+
+  <h2>What the practice looks like</h2>
+  <p>The workbooks mark themselves as the student answers, and each one shows a score at the end.
+  These are screenshots of the actual pages.</p>
+  <div class="cards">
+    <figure class="card" style="margin:0">
+      <p class="meta">Workbook 1 — Electricity</p>
+      <img src="materials/previews/assignment-1.png" width="800" height="500" loading="lazy"
+           alt="Screenshot of workbook 1: a question about voltage in a simple circuit"
+           style="width:100%;height:auto;border:1px solid var(--border);border-radius:.4rem">
+    </figure>
+    <figure class="card" style="margin:0">
+      <p class="meta">Workbook 2A — Label the Uno</p>
+      <img src="materials/previews/assignment-2a.png" width="800" height="500" loading="lazy"
+           alt="Screenshot of workbook 2A: an Arduino Uno diagram to be labelled"
+           style="width:100%;height:auto;border:1px solid var(--border);border-radius:.4rem">
+    </figure>
+    <figure class="card" style="margin:0">
+      <p class="meta">Workbook 2B — Symbols and breadboard</p>
+      <img src="materials/previews/assignment-2b.png" width="800" height="500" loading="lazy"
+           alt="Screenshot of workbook 2B: circuit symbols to identify"
+           style="width:100%;height:auto;border:1px solid var(--border);border-radius:.4rem">
+    </figure>
+  </div>
+
+  <h2>How to work through the course</h2>
+  <ol class="tight">
+    <li>Read one lecture, and stop at every example.</li>
+    <li>Build the example on the breadboard before looking at the given wiring.</li>
+    <li>Do the matching workbook while the lecture is still fresh, then redo it until the score is 5/5.</li>
+    <li>Keep a notebook with the measured numbers next to the calculated ones. That habit is what
+    makes Lecture 2 stick.</li>
+  </ol>
+
+  <p class="meta">Not sure which lecture a question belongs to? Ask in class, or email
+  <a href="mailto:abdelrahman.elsaid.elsawy@gmail.com">abdelrahman.elsaid.elsawy@gmail.com</a>.</p>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    CodeCraftLab &middot; <a href="index.html">Home</a> &middot;
+    <a href="weekly.html">Weekly updates</a> &middot;
+    <a href="https://abdelrahmanelsaidelsawy.github.io/">About the instructor</a>
+  </div>
+</footer>
+
+</body>
+</html>

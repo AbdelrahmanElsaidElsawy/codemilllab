@@ -1,0 +1,31 @@
+# Keeps the "new material every week" promise honest: if the weekly log has no entry
+# for the current week, tools/weekly_check.py files (or renews) a reminder issue.
+# GITHUB_TOKEN and GITHUB_REPOSITORY are provided by the runner, so the script needs
+# no secrets configured by hand. It only needs the issues:write permission below.
+name: weekly-reminder
+
+on:
+  schedule:
+    # Sunday 18:00 UTC (21:00 Istanbul) - before the new week's material is due.
+    - cron: 0 18 * * 0
+  workflow_dispatch:
+  push:
+    paths:
+      - weekly.html
+      - weekly_ar.html
+      - tools/weekly_check.py
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  remind:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Check the weekly log
+        run: python tools/weekly_check.py

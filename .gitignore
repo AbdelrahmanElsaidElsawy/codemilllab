@@ -1,0 +1,14 @@
+# Authoring leftovers and local-only files
+*.old
+*_old*.html
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.tmp
+~$*
+
+# Never publish these, even if they are dropped in here by mistake
+autodesk_backup_code.txt
+*.backup_code.txt
+rukayyah/
+student-work/
